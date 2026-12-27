@@ -1,0 +1,21 @@
+import React from 'react';
+
+const StudentDetails = ({ student, onClose }) => {
+     if (!student) return null;
+    return (
+        <div>
+      <h2 id="modal-title">Student Details</h2>
+
+      <p><b>Name:</b> {student.name}</p>
+      <p><b>Register Number:</b> {student.regNo}</p>
+      <p><b>Department:</b> {student.department}</p>
+      <p><b>CGPA:</b> {student.cgpa}</p>
+      <p><b>Academic Status:</b> {student.status}</p>
+
+      <button onClick={onClose}>
+        Close
+      </button>
+    </div>
+  );
+}
+export default StudentDetails;
